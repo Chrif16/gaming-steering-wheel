@@ -11,6 +11,7 @@ the biggest challenge i tried to solve is how to account for the wires spinning 
 <img width="1507" height="787" alt="image" src="https://github.com/user-attachments/assets/7089f53b-ff08-496a-890f-82e2dae98fbf" />
 <img width="1487" height="777" alt="image" src="https://github.com/user-attachments/assets/c76c14e2-9b21-49bc-aa71-bcd3adf5a597" />
 i also used a simple gear system to transfer the spin because the shaft didnt fit the rotary encoder and also mounting it would have been a pain to design. so this was the better option in my opinion.
+
 # Schematic
 <img width="1585" height="843" alt="image" src="https://github.com/user-attachments/assets/3a340fa1-0794-4325-a7c3-59ded30314bf" />
 
