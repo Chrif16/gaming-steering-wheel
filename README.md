@@ -6,6 +6,7 @@ a digital steering wheel for halflife week2 hackclub. i tried to focuse on the c
 # first concept
 <img width="937" height="877" alt="image" src="https://github.com/user-attachments/assets/7cfd5f89-df29-426f-af25-066a61113353" />
 turning the plastic wheel turns the attached rotary encoder that sends a signal via the esp32 to your computer
+
 # CAD
 the biggest challenge i tried to solve is how to account for the wires spinning with the wheel but i figured it out with putting a tube through the shaft and transferring the spin with gears to the rotary encoder
 <img width="1507" height="787" alt="image" src="https://github.com/user-attachments/assets/7089f53b-ff08-496a-890f-82e2dae98fbf" />
